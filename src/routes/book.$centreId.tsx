@@ -30,9 +30,9 @@ function BookPage() {
   const centre = centreById(centreId);
   const crops = CROPS.filter((c) => centre.crops.includes(c.id));
 
-  const [cropId, setCropId] = useState(crops[0]?.id ?? CROPS[0].id);
+  const [cropId, setCropId] = useState(crops[0]?.id ?? "paddy");
   const [qty, setQty] = useState(10);
-  const [date, setDate] = useState(DATE_OPTIONS[0].value);
+  const [date, setDate] = useState(DATE_OPTIONS[0]?.value ?? "2026-09-09");
   const [slot, setSlot] = useState<string | null>(null);
   const [token, setToken] = useState<string | null>(null);
 

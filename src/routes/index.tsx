@@ -169,7 +169,7 @@ function HomePage() {
 
       {activeBooking && (
         <p className="mt-6 rounded-2xl bg-accent p-4 text-xs leading-relaxed text-accent-foreground">
-          {t("reachBy")} {activeBooking.slot.split("–")[0].trim()} ·{" "}
+          {t("reachBy")} {activeBooking.slot.split("–")[0]?.trim()} ·{" "}
           {loc(cropById(activeBooking.cropId).name)} {activeBooking.quantity} q
         </p>
       )}
