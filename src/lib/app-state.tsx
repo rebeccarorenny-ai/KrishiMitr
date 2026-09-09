@@ -19,7 +19,7 @@ type Ctx = {
   addBooking: (b: Omit<Booking, "id" | "token" | "status" | "stage" | "payment">) => Booking;
   cancelBooking: (id: string) => void;
   advanceStage: (id: string) => void;
-  activeBooking?: Booking;
+  activeBooking: Booking | undefined;
   notices: Notice[];
   markAllRead: () => void;
   unreadCount: number;
