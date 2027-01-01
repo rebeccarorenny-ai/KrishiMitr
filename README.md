@@ -1,26 +1,98 @@
-# Krishi Mitra Connect
+# 🌱 KrishiMitra
 
-Create the complete interactive mobile-first web app UI called “KrishiMitra” exactly as requested: an accessible Indian farmer-facing government procurement slot booking, digital queue/token, notifications, tracking, bookings, centre discovery, profile and help experience. Include all major screens, realistic sample data, Malayalam/Hindi/English language selection, bottom navigation with exactly Home, Bookings, Track, Profile, and prototype interactions connecting the full user flow. Keep the design modern, simple, trustworthy, green/white/warm neutral, not a generic agriculture dashboard.
+**A mobile-first farmer procurement slot booking and queue management prototype.**
 
-This project was built with [Lovable](https://lovable.dev).
+KrishiMitra is a multilingual web application designed to simplify the agricultural procurement experience for farmers. It provides an intuitive interface for discovering procurement centres, booking time slots, tracking queue progress and viewing booking information.
 
-**Live app**: https://agri-slot-ease.lovable.app
+The project focuses on making the procurement process more accessible through a simple, user-friendly interface with support for regional languages.
 
-## Build with Lovable
+🔗 **Live Demo:** [KrishiMitra](https://agri-slot-ease.lovable.app)
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/6ad24692-eaf0-42d2-b18f-980c710ca1de).
+## ✨ Features
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+- **Multilingual Interface:** Switch between English, Malayalam and Hindi.
+- **Centre Discovery:** Browse procurement centres and filter them by accepted crops.
+- **Slot Booking:** Select a crop, enter quantity, choose a date and reserve a sample time slot.
+- **Digital Tokens:** Generate a booking token upon confirmation.
+- **Queue Tracking:** View token position, estimated waiting time and procurement stages.
+- **Booking Management:** View upcoming, completed and cancelled bookings.
+- **Notifications:** View sample queue alerts, payment updates and announcements.
+- **Farmer Profile:** View sample farmer details, landholding and payment information.
+- **Responsive Design:** Mobile-first interface with bottom navigation.
 
-## Development
+## 🛠️ Tech Stack
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+- **Frontend:** React, TypeScript
+- **Build Tool:** Vite
+- **Routing:** TanStack Router
+- **Styling:** Tailwind CSS
+- **UI Components:** Radix UI, Lucide React
+- **Development Platform:** Lovable
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+## 🌐 Languages
+
+- English
+- Malayalam
+- Hindi
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone <repository-url>
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd <repository-folder>
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## 📁 Project Structure
+
+```text
+src/
+├── components/    # Reusable UI components
+├── hooks/         # Custom React hooks
+├── lib/           # Application state, data and utilities
+└── routes/        # Application pages and routing
+
+public/            # Static assets
 ```
+
+## ⚠️ Project Scope
+
+KrishiMitra is currently a **frontend prototype** built to demonstrate the user experience and interactions of a digital agricultural procurement platform.
+
+- Uses fictional farmer, procurement centre and booking data.
+- Booking and queue updates are handled through local application state.
+- Does not connect to a live government procurement database.
+- Does not process actual payments or create real procurement reservations.
+
+No real farmer or banking information is used in the demonstration data.
+
+## 👩‍💻 Development
+
+This project was developed using [Lovable](https://lovable.dev), with GitHub integration for version control and code management.
