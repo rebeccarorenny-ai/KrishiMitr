@@ -51,8 +51,9 @@ function HelpPage() {
       </a>
 
       <p className="mt-4 rounded-2xl bg-accent p-4 text-xs leading-relaxed text-accent-foreground">
-        Carry your Farmer ID, Aadhaar, land record (RoR) and bank passbook copy to the centre. Token
-        holders are served in slot order; late arrivals move to the end of the queue.
+        Check with your local procurement centre about the documents required
+        for registration and slot booking. Only share personal and banking
+        information through verified official channels.
       </p>
     </AppShell>
   );
