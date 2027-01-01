@@ -1,4 +1,4 @@
-# 🌱 KrishiMitra
+# 🌱 KrishiMitr
 
 **A mobile-first farmer procurement slot booking and queue management prototype.**
 
@@ -6,7 +6,7 @@ KrishiMitra is a multilingual web application designed to simplify the agricultu
 
 The project focuses on making the procurement process more accessible through a simple, user-friendly interface with support for regional languages.
 
-🔗 **Live Demo:** [KrishiMitra](https://agri-slot-ease.lovable.app)
+🔗 **Live Demo:** [KrishiMitr](https://agri-slot-ease.lovable.app)
 
 ## ✨ Features
 
@@ -47,13 +47,13 @@ The project focuses on making the procurement process more accessible through a 
 1. Clone the repository:
 
    ```bash
-   git clone <repository-url>
+   git clone [<repository-url>](https://github.com/rebeccarorenny-ai/KrishiMitr.git)
    ```
 
 2. Navigate to the project directory:
 
    ```bash
-   cd <repository-folder>
+   cd KrishiMitr
    ```
 
 3. Install dependencies:
@@ -84,7 +84,7 @@ public/            # Static assets
 
 ## ⚠️ Project Scope
 
-KrishiMitra is currently a **frontend prototype** built to demonstrate the user experience and interactions of a digital agricultural procurement platform.
+KrishiMitr is currently a **frontend prototype** built to demonstrate the user experience and interactions of a digital agricultural procurement platform.
 
 - Uses fictional farmer, procurement centre and booking data.
 - Booking and queue updates are handled through local application state.
